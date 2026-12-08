@@ -7,7 +7,7 @@
 
 能写代码，也善借 AI 之力。不拘语言与框架，唯求把东西做出来、跑起来。
 
-持续打磨，持续贡献。造物而已，尽心而已。
+蒙学稚童罢了，持续打磨，持续贡献。造物而已，尽心而已。
 
 ---
 
@@ -16,7 +16,7 @@
 - **[ai-agent-learning-lab](https://github.com/yiqiui/ai-agent-learning-lab)** <a href="https://github.com/yiqiui/ai-agent-learning-lab"><img src="https://img.shields.io/github/stars/yiqiui/ai-agent-learning-lab?style=social" alt="GitHub stars" height="16"></a> — AI Agent 学习与实战实验室：Python/Go/Java 多语言、MCP/A2A、RAG、多智能体、全栈 Web Demo（Mock 可跑，支持切换真实模型）
 - **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> — 轻量级跨平台数据库管理工具，支持 100+ 数据库，桌面端 / CLI / Docker / 内置 AI
 - **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — 原生桌面 SSH 工作台，终端 / SFTP / 端口转发 / VNC-RDP / AI 助手同处一窗，Go + Viva，无 WebView
-- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — 蒙学稚童罢了
+- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — Go 优先的 GPU 原生桌面框架，直连 Metal / Direct3D / Vulkan，无 WebView、无内置运行时
 
 ---
 
@@ -24,7 +24,7 @@
 
 - **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> — 轻量级跨平台数据库管理工具，支持 100+ 数据库，桌面端 / CLI / Docker / 内置 AI
 - **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — 原生桌面 SSH 工作台，终端 / SFTP / 端口转发 / VNC-RDP / AI 助手同处一窗，Go + Viva，无 WebView
-- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — 蒙学稚童罢了
+- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — Go 优先的 GPU 原生桌面框架，直连 Metal / Direct3D / Vulkan，无 WebView、无内置运行时
 
 ---
 
