@@ -3,11 +3,7 @@
 ![Views](https://komarev.com/ghpvc/?username=yiqiui&label=views&color=0e75b6&style=flat-square)
 ![GitHub Followers](https://img.shields.io/github/followers/yiqiui?color=ff69b4&style=flat-square)
 
-八载 Java / Go 后端，兼写前端。近来沉迷 AI Agent，从 Prompt、RAG 到多智能体与工程化，一路边学边造。
-
-能写代码，也善借 AI 之力。不拘语言与框架，唯求把东西做出来、跑起来。
-
-蒙学稚童罢了，持续打磨，持续贡献。造物而已，尽心而已。
+蒙学稚童罢了
 
 ---
 
