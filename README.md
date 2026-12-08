@@ -1,33 +1,33 @@
-### ?? ????
+### 👋 余，弈秋
 
 ![Views](https://komarev.com/ghpvc/?username=yiqiui&label=views&color=0e75b6&style=flat-square)
 ![GitHub Followers](https://img.shields.io/github/followers/yiqiui?color=ff69b4&style=flat-square)
 
-??????
+蒙学稚童罢了
 
 ---
 
-### ?? Building
+### 🚧 Building
 
-- **[ai-agent-learning-lab](https://github.com/yiqiui/ai-agent-learning-lab)** <a href="https://github.com/yiqiui/ai-agent-learning-lab"><img src="https://img.shields.io/github/stars/yiqiui/ai-agent-learning-lab?style=social" alt="GitHub stars" height="16"></a> ? AI Agent ?????????Python/Go/Java ????MCP/A2A?RAG???????? Web Demo?Mock ????????????
-- **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> ? ???????????????? 100+ ??????? / CLI / Docker / ?? AI
-- **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> ? ???? SSH ?????? / SFTP / ???? / VNC-RDP / AI ???????Go + Viva?? WebView
-- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> ? Go ??? GPU ????????? Metal / Direct3D / Vulkan?? WebView???????
-
----
-
-### ?? Contributing to
-
-- **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> ? ???????????????? 100+ ??????? / CLI / Docker / ?? AI
-- **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> ? ???? SSH ?????? / SFTP / ???? / VNC-RDP / AI ???????Go + Viva?? WebView
-- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> ? Go ??? GPU ????????? Metal / Direct3D / Vulkan?? WebView???????
-- **[Magpie](https://github.com/yetone/magpie)** <a href="https://github.com/yetone/magpie"><img src="https://img.shields.io/github/stars/yetone/magpie?style=social" alt="GitHub stars" height="16"></a> ? ??????? AI ??????????? Claude Code / Codex ??? Agent ????
+- **[ai-agent-learning-lab](https://github.com/yiqiui/ai-agent-learning-lab)** <a href="https://github.com/yiqiui/ai-agent-learning-lab"><img src="https://img.shields.io/github/stars/yiqiui/ai-agent-learning-lab?style=social" alt="GitHub stars" height="16"></a> — AI Agent 学习与实战实验室：Python/Go/Java 多语言、MCP/A2A、RAG、多智能体、全栈 Web Demo（Mock 可跑，支持切换真实模型）
+- **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> — 轻量级跨平台数据库管理工具，支持 100+ 数据库，桌面端 / CLI / Docker / 内置 AI
+- **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — 原生桌面 SSH 工作台，终端 / SFTP / 端口转发 / VNC-RDP / AI 助手同处一窗，Go + Viva，无 WebView
+- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — Go 优先的 GPU 原生桌面框架，直连 Metal / Direct3D / Vulkan，无 WebView、无内置运行时
 
 ---
 
-### ?? ???
+### 🤝 Contributing to
 
-**????**
+- **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> — 轻量级跨平台数据库管理工具，支持 100+ 数据库，桌面端 / CLI / Docker / 内置 AI
+- **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — 原生桌面 SSH 工作台，终端 / SFTP / 端口转发 / VNC-RDP / AI 助手同处一窗，Go + Viva，无 WebView
+- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — Go 优先的 GPU 原生桌面框架，直连 Metal / Direct3D / Vulkan，无 WebView、无内置运行时
+- **[Magpie](https://github.com/yetone/magpie)** <a href="https://github.com/yetone/magpie"><img src="https://img.shields.io/github/stars/yetone/magpie?style=social" alt="GitHub stars" height="16"></a> — 把你付费的各类 AI 套餐聚合到一个网关，供 Claude Code / Codex 等任意 Agent 统一调用
+
+---
+
+### 🛠 技术栈
+
+**编程语言**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
@@ -40,7 +40,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**?? & ??**
+**前端 & 桌面**
 
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -49,7 +49,7 @@
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
 
-**?? & ??**
+**后端 & 框架**
 
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -69,7 +69,7 @@
 ![RAG](https://img.shields.io/badge/RAG-0E75B6?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
-**????**
+**数据存储**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -79,7 +79,7 @@
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
-**?? & ??**
+**工具 & 平台**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -93,6 +93,6 @@
 
 ---
 
-### ?? ????
+### 🌱 当前动态
 
-- ?????? AI Agent ???? LLM/Prompt ? RAG??????MCP/A2A ??????
+- 正在系统学习 AI Agent 开发：从 LLM/Prompt 到 RAG、多智能体、MCP/A2A 与工程化落地
