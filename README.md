@@ -10,9 +10,9 @@
 ### 🚧 Building
 
 - **[ai-agent-learning-lab](https://github.com/yiqiui/ai-agent-learning-lab)** <a href="https://github.com/yiqiui/ai-agent-learning-lab"><img src="https://img.shields.io/github/stars/yiqiui/ai-agent-learning-lab?style=social" alt="GitHub stars" height="16"></a> — AI Agent 学习与实战实验室：Python/Go/Java 多语言、MCP/A2A、RAG、多智能体、全栈 Web Demo（Mock 可跑，支持切换真实模型）
-- **[DBX](https://github.com/t8y2/dbx)** <a href="https://github.com/t8y2/dbx"><img src="https://img.shields.io/github/stars/t8y2/dbx?style=social" alt="GitHub stars" height="16"></a> — 轻量级跨平台数据库管理工具，支持 100+ 数据库，桌面端 / CLI / Docker / 内置 AI
-- **[Motty](https://github.com/t8y2/motty)** <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — 原生桌面 SSH 工作台，终端 / SFTP / 端口转发 / VNC-RDP / AI 助手同处一窗，Go + Viva，无 WebView
-- **[Viva](https://github.com/vivaui/viva)** <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — Go 优先的 GPU 原生桌面框架，直连 Metal / Direct3D / Vulkan，无 WebView、无内置运行时
+- **[PinSight](https://github.com/yiqiui/PinSight)** <a href="https://github.com/yiqiui/PinSight"><img src="https://img.shields.io/github/stars/yiqiui/PinSight?style=social" alt="GitHub stars" height="16"></a> — 纯 Rust 的开源截图工具：截图 / 标注 / 贴图 / 长截图 / 录屏 / OCR / GIF 编辑 / 上传，内置 MCP Server，无 WebView
+- **[memcore](https://github.com/yiqiui/memcore)** <a href="https://github.com/yiqiui/memcore"><img src="https://img.shields.io/github/stars/yiqiui/memcore?style=social" alt="GitHub stars" height="16"></a> — 存储无关、策略可插拔的 AI Agent 记忆引擎内核（TypeScript monorepo）
+- **[earth-atlas](https://github.com/yiqiui/earth-atlas)** <a href="https://github.com/yiqiui/earth-atlas"><img src="https://img.shields.io/github/stars/yiqiui/earth-atlas?style=social" alt="GitHub stars" height="16"></a> — 地表志：对标谷歌地球的自然地貌三维图谱，真实卫星影像 + DEM 地形 + 水系与流域专题
 
 ---
 
@@ -90,6 +90,8 @@
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
 ---
