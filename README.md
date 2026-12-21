@@ -17,7 +17,7 @@
 
 ### 🚧 Building
 
-- **[ai-agent-learning-lab](https://github.com/yiqiui/ai-agent-learning-lab)** <a href="https://github.com/yiqiui/ai-agent-learning-lab"><img src="https://img.shields.io/github/stars/yiqiui/ai-agent-learning-lab?style=social" alt="GitHub stars" height="16"></a> — AI Agent 学习与实战实验室：Python/Go/Java 多语言、MCP/A2A、RAG、多智能体、全栈 Web Demo（Mock 可跑，支持切换真实模型）
+- **[gitloom](https://github.com/yiqiui/gitloom)** <a href="https://github.com/yiqiui/gitloom"><img src="https://img.shields.io/github/stars/yiqiui/gitloom?style=social" alt="GitHub stars" height="16"></a> — 拥有 IntelliJ IDEA 质感的 Git 客户端：Rust + egui 编写，还原 IDEA New UI 的 Git 工具窗口体验（提交 / 日志 / 分支 / 合并 / 冲突 / 暂存 / 推送），后台线程调用 git，无 WebView
 - **[PinSight](https://github.com/yiqiui/PinSight)** <a href="https://github.com/yiqiui/PinSight"><img src="https://img.shields.io/github/stars/yiqiui/PinSight?style=social" alt="GitHub stars" height="16"></a> — 纯 Rust 的开源截图工具：截图 / 标注 / 贴图 / 长截图 / 录屏 / OCR / GIF 编辑 / 上传，内置 MCP Server，无 WebView
 - **[memcore](https://github.com/yiqiui/memcore)** <a href="https://github.com/yiqiui/memcore"><img src="https://img.shields.io/github/stars/yiqiui/memcore?style=social" alt="GitHub stars" height="16"></a> — 存储无关、策略可插拔的 AI Agent 记忆引擎内核（TypeScript monorepo）
 - **[earth-atlas](https://github.com/yiqiui/earth-atlas)** <a href="https://github.com/yiqiui/earth-atlas"><img src="https://img.shields.io/github/stars/yiqiui/earth-atlas?style=social" alt="GitHub stars" height="16"></a> — 地表志：对标谷歌地球的自然地貌三维图谱，真实卫星影像 + DEM 地形 + 水系与流域专题
